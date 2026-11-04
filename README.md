@@ -37,7 +37,3 @@
 | **媒体** | FFmpeg · 自研媒体框架 |
 | **协议** | RTP · RTMP · WebRTC |
 | **平台** | Linux · 多线程 · 网络编程 |
-
-<div align="center">
-  <sub>先测出来，再优化。</sub>
-</div>
