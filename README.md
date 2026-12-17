@@ -1,10 +1,12 @@
 <div align="center">
 
-<img src="https://github.com/Cyun0221.png?size=200" width="120" height="120" alt="头像" />
+<img src="https://github.com/Cyun0221.png?size=200" width="120" height="120" alt="Cyun's avatar" />
 
 # Cyun
 
-**视频服务端开发 · C / C++ · 性能优化** · 上海
+**English** · [简体中文](https://github.com/Cyun0221/Cyun0221/blob/main/README.zh-CN.md)
+
+**Video Backend Engineer · C/C++ · Performance Optimization** · Shanghai, China
 
 [![Bilibili](https://img.shields.io/badge/Bilibili-@cyun-00A1D6?logo=bilibili&logoColor=white)](https://space.bilibili.com/39102715)
 [![Blog](https://img.shields.io/badge/Blog-cnblogs-2F6F9F?logo=rss&logoColor=white)](https://www.cnblogs.com/chenyun-/)
@@ -13,27 +15,28 @@
 
 ---
 
-## 关于我
+## About Me
 
-- 🎬 做**视频服务端**：视频的接入、处理、输出这一条链路，维护一套自研的媒体框架
-- ⚡ 偏**性能优化**：延迟、吞吐、帧率稳定性、CPU 与内存占用
-- 🧱 关心的底层：线程模型、内存池、队列与锁、缓存友好性
+I build video backends in C and C++ and maintain an in-house media framework that handles video ingest, processing, and delivery.
 
-## 现在
+I’m especially interested in how threading models, memory pools, and cache locality affect throughput, and how queues and lock contention contribute to latency.
 
-- **在做**：视频链路的性能优化——压延迟、稳帧率、降占用
-- **在看**：Linux 下的性能分析与系统底层
-- **在玩**：给自己写点小工具（最近在折腾一个个人工作台）
+In my free time, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele.
 
-## 技术栈
+## What I’m Working On
+
+- **Video pipelines** — Reducing latency, CPU usage, and memory consumption while keeping frame rates stable.
+- **Linux internals** — Learning how to profile applications and trace bottlenecks down to the system level.
+
+## Tech Stack
 
 ![C++](https://img.shields.io/badge/C++17_/_20-00599C?logo=cplusplus&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
 
-| | |
+| Area | Technologies |
 |---|---|
-| **语言** | C / C++（C++17 / 20） |
-| **媒体** | FFmpeg · 自研媒体框架 |
-| **协议** | RTP · RTMP · WebRTC |
-| **平台** | Linux · 多线程 · 网络编程 |
+| **Languages** | C · C++17 · C++20 |
+| **Media** | FFmpeg · In-house media framework |
+| **Protocols** | RTP · RTMP · WebRTC |
+| **Systems** | Linux · Multithreading · Network programming |
