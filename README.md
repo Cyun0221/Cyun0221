@@ -27,7 +27,7 @@ I've also worked with cloud-native technologies and have some front-end and back
 
 Outside of work, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele. I'm also a fan of actress Shen Yue. My dream is to save enough to retire by 35 — and then keep working on things I genuinely care about.
 
-If you're interested in my projects or anything I'm working on, feel free to reach out — I'd be happy to chat.
+If you're interested in my projects or anything I'm working on, feel free to reach out. I'm also open to conversations and opportunities around audio/video, performance optimization, agents, and infrastructure.
 
 ## What I'm Working On
 
