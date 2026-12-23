@@ -21,7 +21,7 @@
 
 Hey, I'm Cyun, a video backend engineer based in Shanghai, China.
 
-My work focuses on pipeline orchestration, performance optimization, and resource management. In terms of performance, I'm especially interested in how threading models, memory pools, and cache locality affect throughput — and in how queues and lock contention add latency. I also have a basic understanding of codec algorithms and have spent a fair amount of time investigating hang-related issues.
+My work focuses on pipeline orchestration, performance optimization, and resource management. In terms of performance, I'm especially interested in how threading models, memory pools, and cache locality affect throughput — and in how queues and lock contention add latency. I also have a basic understanding of codec algorithms, have spent a fair amount of time investigating hang-related issues, and have done some research on fuzz testing.
 
 I've also worked with cloud-native technologies and have some front-end and back-end development experience. Lately I've been doing agent-related development and research. My interest in infrastructure is a natural extension of my audio/video performance work: from threading models, memory management, lock contention, and resource scheduling to Linux, runtimes, and the infrastructure layer.
 
