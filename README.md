@@ -4,12 +4,12 @@
 
 # Cyun
 
-**English** · [简体中文](https://github.com/Cyun0221/Cyun0221/blob/main/README.zh-CN.md)
+**English** · [简体中文](./README.zh-CN.md)
 
 **Video Backend Engineer · C/C++ · Performance Optimization** · Shanghai, China
 
+[![Website](https://img.shields.io/badge/Website-cyun0221.github.io-2A9D8F?logo=astro&logoColor=white)](https://cyun0221.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-@cyun-00A1D6?logo=bilibili&logoColor=white)](https://space.bilibili.com/39102715)
-[![Blog](https://img.shields.io/badge/Blog-cnblogs-2F6F9F?logo=rss&logoColor=white)](https://www.cnblogs.com/chenyun-/)
 
 </div>
 
@@ -17,25 +17,33 @@
 
 ## About Me
 
-I build video backends in C and C++ and maintain an in-house media framework that handles video ingest, processing, and delivery.
+I build video backends in C and C++ and maintain an in-house media framework that covers ingest, processing, and delivery.
 
-I’m especially interested in how threading models, memory pools, and cache locality affect throughput, and how queues and lock contention contribute to latency.
+I'm especially interested in how threading models, memory pools, and cache locality affect throughput — and in how queues and lock contention add latency.
 
-In my free time, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele.
+Outside of work, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele.
 
-## What I’m Working On
+## What I'm Working On
 
-- **Video pipelines** — Reducing latency, CPU usage, and memory consumption while keeping frame rates stable.
-- **Linux internals** — Learning how to profile applications and trace bottlenecks down to the system level.
+- **Video pipeline optimization** — Reducing latency, CPU usage, and memory consumption while keeping frame rates stable.
+- **Linux internals** — Learning to profile applications and trace bottlenecks down to the system level.
+
+## Featured Projects
+
+| Project | Description |
+| --- | --- |
+| **[Cirrus](https://github.com/Cyun0221/Cirrus)** | A small, readable C++20 media pipeline framework — buffers, caps, elements, and pipelines. |
+| **[Lito](https://github.com/Cyun0221/Lito)** | A glass-minimal HarmonyOS browser shell built with ArkUI and ArkWeb. [Project page](https://cyun0221.github.io/lito/) |
 
 ## Tech Stack
 
+![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C++17_/_20-00599C?logo=cplusplus&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
 ![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
 
 | Area | Technologies |
-|---|---|
+| --- | --- |
 | **Languages** | C · C++17 · C++20 |
 | **Media** | FFmpeg · In-house media framework |
 | **Protocols** | RTP · RTMP · WebRTC |
