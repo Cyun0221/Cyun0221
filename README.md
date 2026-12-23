@@ -10,6 +10,8 @@
 
 [![Website](https://img.shields.io/badge/Website-cyun0221.github.io-2A9D8F?logo=astro&logoColor=white)](https://cyun0221.github.io/)
 [![Bilibili](https://img.shields.io/badge/Bilibili-@cyun-00A1D6?logo=bilibili&logoColor=white)](https://space.bilibili.com/39102715)
+[![Email](https://img.shields.io/badge/Email-chenyun19990221%40qq.com-12B7F5?logo=tencentqq&logoColor=white)](mailto:chenyun19990221@qq.com)
+![Status: Single](https://img.shields.io/badge/Status-Single-E85D75)
 
 </div>
 
@@ -17,38 +19,40 @@
 
 ## About Me
 
-I build video backends in C and C++ and maintain an in-house media framework that covers ingest, processing, and delivery.
+Hey, I'm Cyun, a video backend engineer based in Shanghai, China.
 
-I'm especially interested in how threading models, memory pools, and cache locality affect throughput — and in how queues and lock contention add latency.
+My work focuses on pipeline orchestration, performance optimization, and resource management. In terms of performance, I'm especially interested in how threading models, memory pools, and cache locality affect throughput — and in how queues and lock contention add latency. I also have a basic understanding of codec algorithms and have spent a fair amount of time investigating hang-related issues.
 
-Outside of work, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele.
+I've also worked with cloud-native technologies and have some front-end and back-end development experience. Lately I've been doing agent-related development and research. My interest in infrastructure is a natural extension of my audio/video performance work: from threading models, memory management, lock contention, and resource scheduling to Linux, runtimes, and the infrastructure layer.
+
+Outside of work, I enjoy coding for fun, catching up on TV shows, watching documentaries, skateboarding, and playing the ukulele. I'm also a fan of actress Shen Yue. My dream is to save enough to retire by 35 — and then keep working on things I genuinely care about.
+
+If you're interested in my projects or anything I'm working on, feel free to reach out — I'd be happy to chat.
 
 ## What I'm Working On
 
 - **Meeting quality evaluation platform (at work)** — An end-to-end evaluation platform for R&D, algorithm, and QA teams, making meeting-intelligence quality measurable, reproducible, comparable, and traceable.
   - Covers the full meeting pipeline: speaker diarization (DER), ASR and speaker attribution (CER / WER / cpCER / cpWER), final transcripts, meeting minutes, and action items.
-  - Runs real product workflows to regression-test models, environments, and product versions against baselines, and drills down from a metric drop to the exact error span and source audio.
-- **Video pipeline optimization** — Reducing latency, CPU usage, and memory consumption while keeping frame rates stable.
+  - Runs real product workflows to regression-test models, environments, and product versions against baselines, and traces regressions down to the exact error span, with source audio available for playback.
+- **Agent development & research** — Recently working on agent-related development and research in two areas:
+  - **Personal agent product** — Improving my personal agent product (focused on personal life management), drawing on the strengths of Hermes, Grok Bot, and similar GPT-based bots.
+  - **Workflow efficiency** — Using agent development at work to simplify the problem-localization workflow and reduce its complexity.
 - **[Lito](https://github.com/Cyun0221/Lito)** — A glass-minimal HarmonyOS browser shell I built with ArkUI and ArkWeb.
-- **Linux internals** — Learning to profile applications and trace bottlenecks down to the system level.
+- **Linux internals & infra** — Extending my audio/video performance work from the application layer into the OS and infrastructure, and using profiling tools to trace bottlenecks down to the system level.
 
 ## Featured Projects
 
 | Project | Description |
 | --- | --- |
 | **[Cirrus](https://github.com/Cyun0221/Cirrus)** | A small, readable C++20 media pipeline framework — buffers, caps, elements, and pipelines. |
-| **[Lito](https://github.com/Cyun0221/Lito)** | A glass-minimal HarmonyOS browser shell built with ArkUI and ArkWeb. [Project page](https://cyun0221.github.io/lito/) |
+| **[Lito](https://github.com/Cyun0221/Lito)** | A glass-minimal HarmonyOS browser shell built with ArkUI and ArkWeb; see the [project page](https://cyun0221.github.io/lito/). |
 
 ## Tech Stack
-
-![C](https://img.shields.io/badge/C-00599C?logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++17_/_20-00599C?logo=cplusplus&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black)
-![FFmpeg](https://img.shields.io/badge/FFmpeg-007808?logo=ffmpeg&logoColor=white)
 
 | Area | Technologies |
 | --- | --- |
 | **Languages** | C · C++17 · C++20 |
 | **Media** | FFmpeg · In-house media framework |
-| **Protocols** | RTP · RTMP · WebRTC |
-| **Systems** | Linux · Multithreading · Network programming |
+| **Protocols & Systems** | RTP · RTMP · WebRTC · Linux · Multithreading · Network programming |
+| **Cloud-native** | Docker · Kubernetes · CI/CD |
+| **Frontend & Backend** | Vue · Astro · ArkUI · TypeScript · Node.js · Python · Go · Java |
