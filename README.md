@@ -25,7 +25,11 @@ Outside of work, I enjoy coding for fun, catching up on TV shows, watching docum
 
 ## What I'm Working On
 
+- **Meeting quality evaluation platform (at work)** — An end-to-end evaluation platform for R&D, algorithm, and QA teams, making meeting-intelligence quality measurable, reproducible, comparable, and traceable.
+  - Covers the full meeting pipeline: speaker diarization (DER), ASR and speaker attribution (CER / WER / cpCER / cpWER), final transcripts, meeting minutes, and action items.
+  - Runs real product workflows to regression-test models, environments, and product versions against baselines, and drills down from a metric drop to the exact error span and source audio.
 - **Video pipeline optimization** — Reducing latency, CPU usage, and memory consumption while keeping frame rates stable.
+- **[Lito](https://github.com/Cyun0221/Lito)** — A glass-minimal HarmonyOS browser shell I built with ArkUI and ArkWeb.
 - **Linux internals** — Learning to profile applications and trace bottlenecks down to the system level.
 
 ## Featured Projects
